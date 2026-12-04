@@ -12,6 +12,9 @@ Di HP, agar mudah dibuka lagi:
 
 Di layar kecil, ketuk tombol **☰** di kiri atas untuk membuka daftar tab.
 
+## Unduh PPT
+[AP2_Ringkasan_UAS.pptx](AP2_Ringkasan_UAS.pptx) berisi ringkasan 26 slide: dasar rekursi, list, pohon, graf, relasi M-N, dan pembahasan 4 soal UAS. Buka halaman file di GitHub lalu klik *Download raw file*, atau langsung dari https://1smam.github.io/ap2-belajar-uas/AP2_Ringkasan_UAS.pptx.
+
 ## Isi
 - **Panduan materi**: penjelasan tiap bab, pola yang perlu dihafal, dan pembahasan 4 soal latihan (jawaban disembunyikan agar bisa dicoba dulu). Sumber: `notes.md`.
 - **Tumpukan rekursi**: telusuri frame factorial, length, sum, last langkah demi langkah.
