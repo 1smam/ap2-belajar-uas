@@ -3,6 +3,15 @@
 Ringkasan materi dan visualisasi interaktif untuk persiapan UAS Algoritma dan Pemrograman 2:
 list berkait rekursif, binary search tree, graf, dan relasi M-N.
 
+## Cara membuka situs
+Buka **https://1smam.github.io/ap2-belajar-uas/** di browser mana pun (laptop atau HP). Tidak perlu login atau instal apa pun, hanya perlu internet.
+
+Di HP, agar mudah dibuka lagi:
+- **Chrome Android:** menu ⋮ → *Tambahkan ke layar utama*.
+- **Safari iPhone:** tombol Bagikan → *Tambah ke Layar Utama*.
+
+Di layar kecil, ketuk tombol **☰** di kiri atas untuk membuka daftar tab.
+
 ## Isi
 - **Panduan materi**: penjelasan tiap bab, pola yang perlu dihafal, dan pembahasan 4 soal latihan (jawaban disembunyikan agar bisa dicoba dulu). Sumber: `notes.md`.
 - **Tumpukan rekursi**: telusuri frame factorial, length, sum, last langkah demi langkah.
