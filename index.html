@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Belajar UAS AP2</title>
+<meta name="description" content="Ringkasan materi dan visualisasi interaktif IF2110 Algoritma dan Pemrograman 2">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+</head>
+<body>
+<header class="top">
+  <button id="menuBtn" aria-label="Menu">☰</button>
+  <strong>Belajar UAS AP2</strong>
+  <span class="sub">IF2110 · List, Pohon, Graf, Relasi</span>
+</header>
+<div class="layout">
+  <nav id="nav">
+    <a href="#panduan" data-tab="panduan">📖 Panduan materi</a>
+    <a href="#rekursi" data-tab="rekursi">🧱 Tumpukan rekursi</a>
+    <a href="#list" data-tab="list">🔗 Lab list rekursif</a>
+    <a href="#bst" data-tab="bst">🌳 Lab BST</a>
+    <a href="#graf" data-tab="graf">🕸️ Lab graf</a>
+    <a href="#kuis" data-tab="kuis">✅ Kuis</a>
+    <div id="toc"></div>
+  </nav>
+  <main>
+    <section id="panduan" class="tab"><article id="md" class="md">Memuat…</article></section>
+
+    <section id="rekursi" class="tab">
+      <h2>Tumpukan rekursi (frame)</h2>
+      <p>Lihat bagaimana frame menumpuk sampai basis, lalu hasil dikirim kembali satu per satu.</p>
+      <div class="row">
+        <label>Fungsi
+          <select id="rFn">
+            <option value="fact">factorial(n)</option>
+            <option value="len">length(l)</option>
+            <option value="sum">sum(l)</option>
+            <option value="last">last(l) (basis-1)</option>
+          </select>
+        </label>
+        <label>Masukan <input id="rIn" value="4" size="14"></label>
+        <button id="rRun">Mulai</button>
+        <button id="rPrev">◀ Mundur</button>
+        <button id="rNext">Maju ▶</button>
+      </div>
+      <p class="hint" id="rHint"></p>
+      <div class="stackwrap"><div id="rStack" class="stack"></div><div id="rLog" class="log"></div></div>
+    </section>
+
+    <section id="list" class="tab">
+      <h2>Lab list rekursif</h2>
+      <p>Jalankan operasi soal UAS 1 dan lihat jejak rekursinya. Elemen dipisah koma.</p>
+      <div class="row">
+        <label>Operasi
+          <select id="lOp">
+            <option value="findX">findX(l, x)</option>
+            <option value="splitUnique">splitUnique(L) → L1, L2</option>
+            <option value="mergeZigzag">mergeZigzag(L1, L2)</option>
+            <option value="deleteX">deleteX(l, x)</option>
+            <option value="dedupAdj">hapus duplikat berurutan</option>
+            <option value="reverseOnto">reverseOnto(l, acc)</option>
+          </select>
+        </label>
+      </div>
+      <div class="row">
+        <label>List 1 <input id="lA" value="1,2,2,3,4,4" size="22"></label>
+        <label>List 2 / acc <input id="lB" value="6,7,8" size="14"></label>
+        <label>x <input id="lX" value="2" size="4"></label>
+        <button id="lRun">Jalankan</button>
+      </div>
+      <div id="lOut"></div>
+      <pre id="lTrace" class="trace"></pre>
+    </section>
+
+    <section id="bst" class="tab">
+      <h2>Lab Binary Search Tree</h2>
+      <p>Bangun BST dengan <code>insertBook</code> (id sama menambah <code>count</code>), lalu coba <code>countBookPos</code> dan <code>findBookPos</code>. Simpul yang dikunjungi disorot.</p>
+      <div class="row">
+        <label>Id buku <input id="bId" size="8" placeholder="mis. 50"></label>
+        <button id="bIns">insertBook</button>
+        <button id="bDemo">Isi contoh</button>
+        <button id="bClear">Kosongkan</button>
+      </div>
+      <div class="row">
+        <label>idMin <input id="bMin" size="4" value="30"></label>
+        <label>idMax <input id="bMax" size="4" value="60"></label>
+        <button id="bCount">countBookPos</button>
+        <label>bookId <input id="bFind" size="4" value="60"></label>
+        <button id="bPos">findBookPos</button>
+        <button id="bIn">Inorder</button>
+      </div>
+      <p id="bMsg" class="hint"></p>
+      <div id="bSvg" class="canvas"></div>
+    </section>
+
+    <section id="graf" class="tab">
+      <h2>Lab graf (list node + list edge)</h2>
+      <p>Dua list terpisah. Edge menyimpan alamat <code>nodeAsal</code> dan <code>nodeTujuan</code>. Coba <code>searchEdge</code> dan <code>delNode</code>.</p>
+      <div class="row">
+        <label>Node <input id="gN" size="4"></label><button id="gAddN">insertNode</button>
+        <label>Asal <input id="gA" size="4"></label>
+        <label>Tujuan <input id="gT" size="4"></label>
+        <button id="gAddE">insertEdge</button>
+        <button id="gSearch">searchEdge</button>
+      </div>
+      <div class="row">
+        <label>Hapus node <input id="gD" size="4"></label><button id="gDel">delNode</button>
+        <button id="gDemo">Isi contoh</button>
+        <button id="gClear">Kosongkan</button>
+      </div>
+      <p id="gMsg" class="hint"></p>
+      <div id="gSvg" class="canvas"></div>
+      <div class="two"><div><h4>List node</h4><div id="gListN" class="chips"></div></div><div><h4>List edge</h4><div id="gListE" class="chips"></div></div></div>
+      <pre id="gLog" class="trace"></pre>
+    </section>
+
+    <section id="kuis" class="tab">
+      <h2>Kuis cepat</h2>
+      <div id="quiz"></div>
+      <p id="score" class="hint"></p>
+    </section>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
